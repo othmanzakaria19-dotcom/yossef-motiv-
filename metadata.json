@@ -1,0 +1,6 @@
+{
+  "name": "fone.ma",
+  "description": "Boutique d'accessoires mobiles et audio au Maroc — Coques iPhone, Écouteurs QCY, Chargeurs & Protection Intégrale. Paiement à la livraison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
